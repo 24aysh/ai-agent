@@ -58,6 +58,7 @@ Assistant:
 `;
 
 function getWeatherDetails(city) {
+  // call real api here
   if (city.toLowerCase() == "patiala") {
     return "10 °C";
   }
@@ -78,8 +79,6 @@ function getWeatherDetails(city) {
   }
   return "55 °C";
 }
-
-const user = "Hey, what is the sum of Weather of Patiala and bangalore?";
 
 const messages = [{ role: "system", content: SYSTEM_PROMPT }];
 
