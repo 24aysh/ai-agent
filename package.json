@@ -1,0 +1,25 @@
+{
+  "name": "ai-agent",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/24aysh/ai-agent#readme",
+  "bugs": {
+    "url": "https://github.com/24aysh/ai-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/24aysh/ai-agent.git"
+  },
+  "license": "ISC",
+  "author": "Ayush",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.37.0",
+    "readline-sync": "^1.4.10"
+  }
+}
